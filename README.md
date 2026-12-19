@@ -9,6 +9,7 @@
 ![大鹅骑车，墨镜落到脸上并跟随头部运动，黄色草帽轻轻弹起](goose-ride.gif)
 
 [查看《大鹅骑车》完整示例代码](goose-ride.js) · 10 秒 · 16∶9
+<img width="1763" height="1136" alt="{970AAC50-9C24-4948-9826-9EAA0B40B7A5}" src="https://github.com/user-attachments/assets/37690fbc-bc64-41b1-a746-647a840fa6e2" />
 
 墨镜只需要设定一次跟随对象。大鹅骑向前方、头部上下起伏时，墨镜会跟着动。给墨镜单独加几个关键帧，就能做出从空中落到鼻梁上的效果。
 
